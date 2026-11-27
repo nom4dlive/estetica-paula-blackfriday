@@ -4,9 +4,9 @@ import PaulaEmblem from './brand/PaulaEmblem';
 import paulaHero from '../assets/paula_hero.jpg';
 
 export default function Hero({ onExploreClick }) {
-  // Countdown timer locked strictly to Sunday 15/11/2026 23:59:59 BRT
+  // Countdown timer locked strictly to Sunday 30/11/2026 23:59:59 BRT
   const getTimeLeft = () => {
-    const target = new Date('2026-11-15T23:59:59-03:00');
+    const target = new Date('2026-11-30T23:59:59-03:00');
     const now = new Date();
     const diff = Math.max(0, target - now);
     return {
@@ -38,7 +38,7 @@ export default function Hero({ onExploreClick }) {
             {/* Tag badge with authentic PaulaEmblem & Crimson pulse */}
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-gradient-to-r from-red-950/60 to-black/80 border border-red-500/40 text-red-300 text-xs font-semibold tracking-wider shadow-lg">
               <span className="w-2 h-2 rounded-full bg-red-500 animate-ping" />
-              <span>BLACK FRIDAY VIP 2026 • LOTE EXCLUSIVO DE RETORNO</span>
+              <span>BLACK FRIDAY VIP • 11 OFERTAS EXCLUSIVAS</span>
             </div>
 
             {/* Headline */}
@@ -51,7 +51,7 @@ export default function Hero({ onExploreClick }) {
 
             {/* Subheading */}
             <p className="text-slate-300 text-sm sm:text-base leading-relaxed max-w-2xl mx-auto lg:mx-0">
-              Escolha entre os <strong className="text-white">6 protocolos consagrados</strong> da Dra. Paula Feliciano, garanta sua condição com opção <strong className="text-emerald-400">Pix com super desconto</strong> ou <strong className="text-[#FFDF73]">Cartão em até 10x</strong>, assine seu termo direto no celular e realize suas sessões ainda em 2026.
+              Escolha entre as <strong className="text-white">11 ofertas consagradas</strong> da Dra. Paula Feliciano, garanta sua condição com opção <strong className="text-emerald-400">Pix com super desconto</strong> ou <strong className="text-[#FFDF73]">Cartão em até 10x</strong>, assine seu termo direto no celular e aproveite <strong className="text-white">90 dias de validade</strong> para realizar seus tratamentos.
             </p>
 
             {/* Urgency Countdown Box (Black Metal Edition) */}
@@ -59,7 +59,7 @@ export default function Hero({ onExploreClick }) {
               <div className="flex items-center justify-between text-xs text-[#FFDF73] font-medium mb-2.5">
                 <span className="inline-flex items-center gap-1.5 font-bold">
                   <Clock className="w-4 h-4 text-red-500" />
-                  Encerra neste Domingo (15/11 às 23:59):
+                  Encerra neste Domingo (30/11 às 23:59):
                 </span>
                 <span className="text-red-400 font-black uppercase tracking-wider text-[10px] bg-red-950/60 px-2 py-0.5 rounded border border-red-500/30">
                   Poucas Vagas
@@ -100,7 +100,7 @@ export default function Hero({ onExploreClick }) {
                 onClick={onExploreClick}
                 className="w-full sm:w-auto px-8 py-3.5 rounded-xl bg-gradient-to-r from-[#FFDF73] via-[#D4AF37] to-[#B38F24] hover:brightness-110 text-black font-black text-sm tracking-wider uppercase shadow-xl shadow-[#D4AF37]/20 flex items-center justify-center gap-2 group tap-luxury transition-luxury transform hover:scale-[1.02]"
               >
-                <span>Garantir Condição VIP 2026</span>
+                <span>Garantir Oferta VIP</span>
                 <ArrowDown className="w-4 h-4 group-hover:translate-y-0.5 transition-transform" />
               </button>
             </div>
@@ -109,7 +109,7 @@ export default function Hero({ onExploreClick }) {
             <div className="pt-3 grid grid-cols-1 sm:grid-cols-3 gap-2.5 text-xs text-slate-300">
               <div className="flex items-center gap-2 justify-center lg:justify-start">
                 <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
-                <span>Realização garantida em 2026</span>
+                <span>Validade de 90 dias para realizar</span>
               </div>
               <div className="flex items-center gap-2 justify-center lg:justify-start">
                 <ShieldCheck className="w-4 h-4 text-[#D4AF37] shrink-0" />

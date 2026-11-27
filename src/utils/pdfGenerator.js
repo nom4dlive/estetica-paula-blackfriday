@@ -51,12 +51,12 @@ export async function generateContractPDF({
   doc.setTextColor(203, 182, 139);
   doc.setFont('helvetica', 'bold');
   doc.setFontSize(8);
-  doc.text('TERMO OFICIAL DE ADESÃO & CONSENTIMENTO — BLACK FRIDAY 2026', pageWidth / 2, logoEmbedded ? 25 : 16, { align: 'center' });
+  doc.text('TERMO OFICIAL DE ADESÃO & CONSENTIMENTO — BLACK FRIDAY VIP', pageWidth / 2, logoEmbedded ? 25 : 16, { align: 'center' });
 
   doc.setTextColor(200, 210, 225);
   doc.setFont('helvetica', 'normal');
   doc.setFontSize(7);
-  doc.text('ESTÉTICA AVANÇADA • PROCEDIMENTOS ESTÉTICA AVANÇADA • VALIDADE VINCULADA AO EXERCÍCIO DE 2026', pageWidth / 2, logoEmbedded ? 30 : 22, { align: 'center' });
+  doc.text('ESTÉTICA AVANÇADA • PROCEDIMENTOS ESTÉTICOS • VALIDADE DE 90 DIAS A CONTAR DA AQUISIÇÃO', pageWidth / 2, logoEmbedded ? 30 : 22, { align: 'center' });
 
   let y = 44;
 
@@ -80,7 +80,7 @@ export async function generateContractPDF({
   doc.setFont('helvetica', 'normal');
   doc.setFontSize(8.5);
   doc.setTextColor(51, 65, 85);
-  doc.text('CONTRATADA: DRA. PAULA FELICIANO — Estética Avançada Esteta | WhatsApp: (11) 98608-1762', margin + 4, y + 12);
+  doc.text('CONTRATADA: DRA. PAULA FELICIANO — Estética Avançada Esteta | WhatsApp: (11) 92155-0897', margin + 4, y + 12);
   doc.text(`CONTRATANTE: ${patient.name.toUpperCase()} | CPF: ${patient.cpf}`, margin + 4, y + 18);
   doc.text(`WHATSAPP: ${patient.phone} | E-MAIL: ${patient.email}`, margin + 4, y + 24);
 
@@ -125,8 +125,8 @@ export async function generateContractPDF({
 
   const clauses = [
     {
-      title: 'CLÁUSULA 1ª — VIGÊNCIA E REALIZAÇÃO OBRIGATÓRIA EM 2026:',
-      body: 'O valor promocional concedido na presente campanha de Black Friday é condicionado de forma expressa e irrevogável ao início e realização de TODAS as sessões contratadas dentro do ano civil de 2026. Sessões não agendadas ou remanescentes após o encerramento do exercício de 2026 expirarão automaticamente.',
+      title: 'CLÁUSULA 1ª — PRAZO DE VALIDADE E AGENDAMENTO (90 DIAS):',
+      body: 'O valor promocional concedido na presente campanha de Black Friday é condicionado de forma expressa ao prazo improrrogável de até 90 (noventa) dias corridos, a contar da data de aquisição, para a realização de todas as sessões contratadas, mediante agendamento prévio obrigatório e estritamente sujeito à disponibilidade de agenda da clínica. Sessões remanescentes após os 90 dias expirarão de pleno direito.',
     },
     {
       title: 'CLÁUSULA 2ª — POLÍTICA DE AGENDAMENTO E REAGENDAMENTO (24 HORAS):',
@@ -255,7 +255,7 @@ export async function generateContractPDF({
     { label: 'Agente de Navegação (User Agent):', value: auditData.userAgent || (typeof navigator !== 'undefined' ? navigator.userAgent : 'Mozilla/5.0 (Mobile Client)') },
     { label: 'Dispositivo / Resolução:', value: typeof window !== 'undefined' && window.screen ? `${window.screen.width}x${window.screen.height} • ${typeof navigator !== 'undefined' ? (navigator.platform || 'Mobile') : 'Web'}` : '1080x1920 • Mobile Touchscreen' },
     { label: 'Método de Coleta da Assinatura:', value: 'Touchscreen / Mouse Canvas Vector Capture (2.5px pressure)' },
-    { label: 'Consentimento Vigência 2026:', value: 'CONFIRMADO E REGISTRADO NO REGISTRO CRIPTOGRÁFICO' },
+    { label: 'Consentimento Vigência (90 Dias):', value: 'CONFIRMADO E REGISTRADO NO REGISTRO CRIPTOGRÁFICO' },
   ];
 
   let rowY = y2 + 14;

@@ -132,9 +132,9 @@ export default function SuccessModal({
           </div>
 
           <div className="flex items-center justify-between">
-            <span className="text-slate-400">Vigência Obrigatória:</span>
+            <span className="text-slate-400">Prazo de Validade:</span>
             <span className="font-semibold text-[#FFDF73] flex items-center gap-1">
-              <Calendar className="w-3.5 h-3.5" /> Sessões em 2026
+              <Calendar className="w-3.5 h-3.5" /> 90 dias a contar da aquisição
             </span>
           </div>
         </div>
@@ -186,7 +186,7 @@ export default function SuccessModal({
         </div>
 
         <p className="text-center text-[10px] text-slate-500">
-          A Dra. Paula Feliciano responderá com as instruções de liquidação e o agendamento da sua primeira sessão para 2026.
+          A Dra. Paula Feliciano responderá com as instruções de liquidação e o agendamento da sua primeira sessão.
         </p>
       </div>
     </div>

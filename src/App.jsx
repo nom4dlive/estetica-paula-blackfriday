@@ -15,8 +15,8 @@ import { isValidCPF, formatCurrency } from './utils/masks';
 import { ShieldCheck, FileSignature, AlertCircle, Lock } from 'lucide-react';
 
 export default function App() {
-  // Selected package (default to Liporeductt as it's the bestselling)
-  const [selectedPackage, setSelectedPackage] = useState(PACKAGES[2]); // Liporeductt
+  // Selected package (default to first package: Body Harmony 10x)
+  const [selectedPackage, setSelectedPackage] = useState(PACKAGES[0]);
   const [paymentMethod, setPaymentMethod] = useState('pix'); // 'pix' | 'credit'
 
   // Patient data

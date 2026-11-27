@@ -39,7 +39,7 @@ export default function Footer() {
                   rel="noopener noreferrer"
                   className="hover:text-emerald-300 transition-colors font-medium text-slate-300"
                 >
-                  (11) 98608-1762
+                  (11) 92155-0897
                 </a>
               </li>
               <li className="flex items-center gap-2">
@@ -55,7 +55,7 @@ export default function Footer() {
               Regulamento Black Friday
             </h4>
             <ul className="space-y-1.5 text-[11px] text-slate-400 leading-relaxed">
-              <li>• Realização obrigatória de todas as sessões no ano civil de 2026.</li>
+              <li>• Validade de 90 dias a contar da aquisição para realizar as sessões.</li>
               <li>• Reagendamentos sujeitos a aviso prévio mínimo de 24h úteis.</li>
               <li>• Vagas sujeitas à disponibilidade de agenda da clínica.</li>
             </ul>

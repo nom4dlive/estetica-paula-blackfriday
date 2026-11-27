@@ -18,7 +18,7 @@ export default function LegalContract({ agreed, setAgreed, error }) {
       <div className="bg-[#05070B] border border-[#D4AF37]/30 rounded-2xl p-4 sm:p-5 max-h-56 overflow-y-auto space-y-3 text-xs text-slate-300 leading-relaxed font-sans shadow-inner">
         <div className="border-b border-[#D4AF37]/20 pb-2">
           <p className="font-bold text-white text-xs uppercase tracking-wide">
-            INSTRUMENTO PARTICULAR DE ADESÃO A PROTOCOLOS ESTÉTICOS — BLACK FRIDAY 2026
+            INSTRUMENTO PARTICULAR DE ADESÃO A PROTOCOLOS ESTÉTICOS — BLACK FRIDAY VIP
           </p>
           <p className="text-[10px] text-[#FFDF73]/80 mt-0.5">
             Dra. Paula Feliciano — Estética Facial &amp; Corporal • Procedimentos Estéticos
@@ -29,10 +29,10 @@ export default function LegalContract({ agreed, setAgreed, error }) {
         <div className="bg-[#D4AF37]/10 border-l-2 border-[#D4AF37] p-2.5 rounded-r-lg space-y-1">
           <p className="font-bold text-[#FFDF73] text-[11px] flex items-center gap-1">
             <Clock className="w-3.5 h-3.5 text-[#D4AF37]" />
-            CLÁUSULA 1ª — DA VIGÊNCIA E REALIZAÇÃO OBRIGATÓRIA EM 2026
+            CLÁUSULA 1ª — DO PRAZO DE VALIDADE E AGENDAMENTO (90 DIAS)
           </p>
           <p className="text-[11px] text-slate-200">
-            A CONTRATANTE tem plena ciência e concorda expressamente que os descontos da campanha Black Friday 2026 são outorgados sob a condição vinculante de que <strong className="text-white">TODAS as sessões do pacote contratado deverão ser iniciadas e integralmente realizadas ainda dentro do ano de 2026</strong>. Sessões não usufruídas ou agendadas até o encerramento do exercício de 2026 expirarão de pleno direito, sem direito a reembolso ou prorrogação para 2027.
+            A CONTRATANTE tem o prazo improrrogável de até <strong className="text-white">90 (noventa) dias corridos</strong>, contados a partir da data de confirmação da aquisição, para realizar os procedimentos estéticos contratados, mediante agendamento prévio obrigatório e estritamente <strong className="text-white">sujeito à disponibilidade de horários da agenda da clínica</strong>. Sessões não usufruídas após os 90 dias expirarão de pleno direito.
           </p>
         </div>
 
@@ -92,10 +92,10 @@ export default function LegalContract({ agreed, setAgreed, error }) {
 
         <div className="text-xs text-slate-200 leading-snug">
           <p className="font-semibold text-white">
-            Li e concordo expressamente com os termos do contrato da Black Friday 2026.
+            Li e concordo expressamente com os termos do contrato da Black Friday VIP.
           </p>
           <p className="text-[11px] text-slate-400 mt-0.5">
-            Estou ciente da realização obrigatória das sessões ainda em 2026 e do aviso prévio de 24h para reagendamento.
+            Estou ciente do prazo de validade de 90 dias a contar da aquisição e do aviso prévio de 24h para reagendamento.
           </p>
         </div>
       </div>
