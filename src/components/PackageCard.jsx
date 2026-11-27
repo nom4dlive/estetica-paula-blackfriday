@@ -30,7 +30,7 @@ export default function PackageCard({ pkg, isSelected, onSelect }) {
           <img
             src={pkg.image}
             alt={pkg.title}
-            className="w-full h-full object-contain object-center group-hover:scale-105 transition-transform duration-500"
+            className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
           />
 
           {/* Promotional Tag */}

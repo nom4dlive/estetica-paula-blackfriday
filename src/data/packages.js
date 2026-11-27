@@ -209,8 +209,8 @@ export const PACKAGES = [
   },
   {
     id: 'laser-flancos',
-    title: 'Laser Subdérmico — Flancos (Pneuzinhos)',
-    tagline: 'Valorize o contorno da cintura e livre-se dos pneuzinhos que marcam',
+    title: 'Laser Subdérmico — Flancos & Linha do Sutiã',
+    tagline: 'Valorize o contorno da cintura e livre-se das dobrinhas que marcam no sutiã',
     badge: 'Laser Subdérmico',
     badgeColor: 'bg-gradient-to-r from-red-950/60 to-black/80 text-red-300 border-red-500/40',
     originalPrice: 2200,
@@ -222,9 +222,9 @@ export const PACKAGES = [
     },
     image: laserFlancosImg,
     category: 'Laser Subdérmico',
-    sessions: '1 Sessão Completa (Ambos os Flancos)',
+    sessions: '1 Sessão Completa (Ambos os Flancos / Sutiã)',
     benefits: [
-      'Redução da gordura localizada nos pneuzinhos da cintura',
+      'Redução da gordura localizada nos pneuzinhos da cintura e linha do sutiã',
       'Valorização do contorno e da silhueta corporal',
       'Estímulo de colágeno promovendo retração da pele lateral',
       'Melhora no conforto e na modelagem corporal com roupas justas',
