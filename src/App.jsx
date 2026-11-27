@@ -104,7 +104,7 @@ export default function App() {
     }
 
     if (!agreed) {
-      newErrors.agreed = 'É obrigatório aceitar os termos do contrato e a regra de realização em 2026.';
+      newErrors.agreed = 'É obrigatório aceitar os termos do contrato e o prazo de validade de 90 dias.';
     }
 
     if (!signatureDataUrl) {
@@ -185,7 +185,7 @@ export default function App() {
                 Contrato de Prestação de Serviços Estéticos
               </h2>
               <p className="text-slate-300 text-xs sm:text-sm max-w-lg mx-auto">
-                Preencha seus dados cadastrais, confira o termo oficial com vigência estrita em 2026 e assine com o dedo no celular.
+                Preencha seus dados cadastrais, confira o termo oficial com validade de 90 dias e assine com o dedo no celular.
               </p>
             </div>
 
@@ -256,7 +256,7 @@ export default function App() {
 
               <hr className="border-slate-800" />
 
-              {/* Step 4: Legal Terms & 2026 Rule */}
+              {/* Step 4: Legal Terms & 90-Day Rule */}
               <LegalContract
                 agreed={agreed}
                 setAgreed={setAgreed}
