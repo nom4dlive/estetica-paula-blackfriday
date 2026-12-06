@@ -10,7 +10,7 @@ export default function Header({ onSelectPackageClick }) {
       {/* Top Banner */}
       <div className="bg-gradient-to-r from-[#7F1D1D] via-[#DC2626] to-[#7F1D1D] text-white py-1 px-4 text-center text-[11px] sm:text-xs font-semibold tracking-wider shadow-sm flex items-center justify-center gap-2">
         <span className="w-1.5 h-1.5 rounded-full bg-white animate-pulse" />
-        <span>BLACK FRIDAY VIP • Lote Oficial com Condições Exclusivas</span>
+        <span>BLACK FRIDAY VIP • Prorrogada até 07/12 com Condições Exclusivas</span>
       </div>
 
       <div className="max-w-6xl mx-auto px-3 sm:px-4 py-2 sm:py-3 flex items-center justify-between gap-2 overflow-hidden">

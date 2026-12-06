@@ -55,6 +55,7 @@ export default function Footer() {
               Regulamento Black Friday
             </h4>
             <ul className="space-y-1.5 text-[11px] text-slate-400 leading-relaxed">
+              <li>• Condições promocionais prorrogadas até 07/12/2026 às 23:59.</li>
               <li>• Validade de 90 dias a contar da aquisição para realizar as sessões.</li>
               <li>• Reagendamentos sujeitos a aviso prévio mínimo de 24h úteis.</li>
               <li>• Vagas sujeitas à disponibilidade de agenda da clínica.</li>

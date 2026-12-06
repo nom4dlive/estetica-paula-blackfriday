@@ -4,9 +4,9 @@ import PaulaEmblem from './brand/PaulaEmblem';
 import paulaHero from '../assets/paula_hero.jpg';
 
 export default function Hero({ onExploreClick }) {
-  // Countdown timer locked strictly to Sunday 30/11/2026 23:59:59 BRT
+  // Countdown timer locked strictly to Monday 07/12/2026 23:59:59 BRT
   const getTimeLeft = () => {
-    const target = new Date('2026-11-30T23:59:59-03:00');
+    const target = new Date('2026-12-07T23:59:59-03:00');
     const now = new Date();
     const diff = Math.max(0, target - now);
     return {
@@ -59,7 +59,7 @@ export default function Hero({ onExploreClick }) {
               <div className="flex items-center justify-between text-xs text-[#FFDF73] font-medium mb-2.5">
                 <span className="inline-flex items-center gap-1.5 font-bold">
                   <Clock className="w-4 h-4 text-red-500" />
-                  Encerra neste Domingo (30/11 às 23:59):
+                  Prorrogada até Segunda (07/12 às 23:59):
                 </span>
                 <span className="text-red-400 font-black uppercase tracking-wider text-[10px] bg-red-950/60 px-2 py-0.5 rounded border border-red-500/30">
                   Poucas Vagas
